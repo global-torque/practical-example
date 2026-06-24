@@ -1,0 +1,5 @@
+git+https://github.com/webdeveloppro/aiohttp_boilerplate@3f1eb71240b6c21287fcb0d03e652142cc3585af#egg=aiohttp_boilerplate
+aiohttp==3.13.2
+asyncpg==0.31.0
+marshmallow==3.26.1
+setuptools==80.0
